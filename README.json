@@ -19,7 +19,7 @@
             "open_issues": 424,
             "owner": "smicallef",
             "repo": "spiderfoot",
-            "stars": 25026,
+            "stars": 25076,
             "topics": [
               "attacksurface",
               "cti",
@@ -56,11 +56,11 @@
             "id": 188836864,
             "language": "Go",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-28T04:44:40Z",
-            "open_issues": 844,
+            "last_commit": "2026-11-29T03:38:43Z",
+            "open_issues": 841,
             "owner": "erigontech",
             "repo": "erigon",
-            "stars": 3620,
+            "stars": 3623,
             "topics": [
               "blockchain",
               "ethereum"
@@ -84,7 +84,7 @@
             "open_issues": 154,
             "owner": "blockchain-etl",
             "repo": "ethereum-etl",
-            "stars": 3131,
+            "stars": 3130,
             "topics": [
               "aws",
               "bigquery",
@@ -162,7 +162,7 @@
             "open_issues": 4,
             "owner": "ApeWorX",
             "repo": "evm-trace",
-            "stars": 319,
+            "stars": 318,
             "topics": [
               "ethereum",
               "python",
@@ -241,7 +241,7 @@
             "open_issues": 519,
             "owner": "3b1b",
             "repo": "manim",
-            "stars": 97044,
+            "stars": 97060,
             "topics": [
               "3b1b-videos",
               "animation",
@@ -521,10 +521,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T19:07:13Z",
-            "open_issues": 3046,
+            "open_issues": 3071,
             "owner": "public-apis",
             "repo": "public-apis",
-            "stars": 501844,
+            "stars": 501958,
             "topics": [
               "api",
               "apis",
@@ -555,11 +555,11 @@
             "id": 162998479,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T05:13:54Z",
-            "open_issues": 426,
+            "last_commit": "2026-11-28T05:13:13Z",
+            "open_issues": 431,
             "owner": "sherlock-project",
             "repo": "sherlock",
-            "stars": 118633,
+            "stars": 118973,
             "topics": [
               "cli",
               "cti",
@@ -594,10 +594,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-25T04:13:57Z",
-            "open_issues": 562,
+            "open_issues": 563,
             "owner": "gitleaks",
             "repo": "gitleaks",
-            "stars": 31395,
+            "stars": 31409,
             "topics": [
               "ai-powered",
               "ci-cd",
@@ -639,7 +639,7 @@
             "open_issues": 24,
             "owner": "mckaywrigley",
             "repo": "ai-code-translator",
-            "stars": 4157,
+            "stars": 4156,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:49.604Z"
@@ -690,11 +690,11 @@
             "id": 499880203,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:52:33Z",
-            "open_issues": 46,
+            "last_commit": "2026-11-29T00:12:19Z",
+            "open_issues": 47,
             "owner": "Jon-Becker",
             "repo": "heimdall-rs",
-            "stars": 1647,
+            "stars": 1648,
             "topics": [
               "cfg",
               "decoder",
@@ -769,8 +769,8 @@
             "id": 36278089,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-25T13:14:36Z",
-            "open_issues": 44,
+            "last_commit": "2026-11-28T08:25:42Z",
+            "open_issues": 20,
             "owner": "igorbarinov",
             "repo": "awesome-bitcoin",
             "stars": 1357,
@@ -838,7 +838,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T15:12:32Z",
-            "open_issues": 215,
+            "open_issues": 217,
             "owner": "ApeWorX",
             "repo": "ape",
             "stars": 1058,
@@ -897,7 +897,7 @@
             "open_issues": 0,
             "owner": "drego85",
             "repo": "tosint",
-            "stars": 883,
+            "stars": 884,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:49.604Z"
@@ -1829,10 +1829,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-18T09:01:46Z",
-            "open_issues": 14,
+            "open_issues": 16,
             "owner": "bkrem",
             "repo": "awesome-solidity",
-            "stars": 7081,
+            "stars": 7080,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1874,7 +1874,7 @@
             "open_issues": 4,
             "owner": "AzizKpln",
             "repo": "Gokboru_Intel",
-            "stars": 2154,
+            "stars": 2153,
             "topics": [
               "advanced",
               "advanced-osint-tool",
@@ -1916,7 +1916,7 @@
             "open_issues": 19,
             "owner": "coinspect",
             "repo": "learn-evm-attacks",
-            "stars": 1801,
+            "stars": 1802,
             "topics": [
               "audit",
               "ethereum",
@@ -1945,7 +1945,7 @@
             "open_issues": 90,
             "owner": "ong",
             "repo": "awesome-decentralized-finance",
-            "stars": 1673,
+            "stars": 1672,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2044,7 +2044,7 @@
             "open_issues": 13,
             "owner": "OhShINT",
             "repo": "ohshint.gitbook.io",
-            "stars": 983,
+            "stars": 984,
             "topics": [
               "corpint",
               "dnint",
@@ -2086,7 +2086,7 @@
             "open_issues": 13,
             "owner": "OhShINT",
             "repo": "ohshint.gitbook.io",
-            "stars": 983,
+            "stars": 984,
             "topics": [
               "corpint",
               "dnint",
@@ -2511,7 +2511,7 @@
             "open_issues": 8,
             "owner": "defi-defense-dao",
             "repo": "defi-risk-tools-list",
-            "stars": 172,
+            "stars": 171,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:49.604Z"
@@ -2712,7 +2712,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:44:49.927Z",
+    "last_updated": "2026-11-29T03:45:40.169Z",
     "original_repository_info": {
       "archived": false,
       "description": "Here we discuss how one can investigate crypto hacks and security incidents, and collect all the possible tools and manuals! PRs are welcome! If any tool is missing - please open PR!",
@@ -2724,7 +2724,7 @@
       "open_issues": 25,
       "owner": "OffcierCia",
       "repo": "On-Chain-Investigations-Tools-List",
-      "stars": 1994,
+      "stars": 1993,
       "topics": [
         "aml",
         "awesome",
