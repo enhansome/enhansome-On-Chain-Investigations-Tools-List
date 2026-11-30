@@ -19,7 +19,7 @@
             "open_issues": 424,
             "owner": "smicallef",
             "repo": "spiderfoot",
-            "stars": 25076,
+            "stars": 25106,
             "topics": [
               "attacksurface",
               "cti",
@@ -56,11 +56,11 @@
             "id": 188836864,
             "language": "Go",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-29T03:38:43Z",
-            "open_issues": 841,
+            "last_commit": "2026-11-30T04:09:18Z",
+            "open_issues": 840,
             "owner": "erigontech",
             "repo": "erigon",
-            "stars": 3623,
+            "stars": 3625,
             "topics": [
               "blockchain",
               "ethereum"
@@ -84,7 +84,7 @@
             "open_issues": 154,
             "owner": "blockchain-etl",
             "repo": "ethereum-etl",
-            "stars": 3130,
+            "stars": 3129,
             "topics": [
               "aws",
               "bigquery",
@@ -238,10 +238,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-09-09T16:23:48Z",
-            "open_issues": 519,
+            "open_issues": 518,
             "owner": "3b1b",
             "repo": "manim",
-            "stars": 97060,
+            "stars": 97103,
             "topics": [
               "3b1b-videos",
               "animation",
@@ -520,11 +520,11 @@
             "id": 54346799,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:07:13Z",
-            "open_issues": 3071,
+            "last_commit": "2026-11-30T03:49:51Z",
+            "open_issues": 3032,
             "owner": "public-apis",
             "repo": "public-apis",
-            "stars": 501958,
+            "stars": 502119,
             "topics": [
               "api",
               "apis",
@@ -555,11 +555,11 @@
             "id": 162998479,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T05:13:13Z",
-            "open_issues": 431,
+            "last_commit": "2026-11-29T05:13:32Z",
+            "open_issues": 430,
             "owner": "sherlock-project",
             "repo": "sherlock",
-            "stars": 118973,
+            "stars": 119341,
             "topics": [
               "cli",
               "cti",
@@ -594,10 +594,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-25T04:13:57Z",
-            "open_issues": 563,
+            "open_issues": 568,
             "owner": "gitleaks",
             "repo": "gitleaks",
-            "stars": 31409,
+            "stars": 31437,
             "topics": [
               "ai-powered",
               "ci-cd",
@@ -639,7 +639,7 @@
             "open_issues": 24,
             "owner": "mckaywrigley",
             "repo": "ai-code-translator",
-            "stars": 4156,
+            "stars": 4157,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:49.604Z"
@@ -690,7 +690,7 @@
             "id": 499880203,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T00:12:19Z",
+            "last_commit": "2026-11-29T22:48:40Z",
             "open_issues": 47,
             "owner": "Jon-Becker",
             "repo": "heimdall-rs",
@@ -728,7 +728,7 @@
             "open_issues": 383,
             "owner": "gurnec",
             "repo": "btcrecover",
-            "stars": 1600,
+            "stars": 1601,
             "topics": [
               "bitcoin",
               "password-recovery"
@@ -770,10 +770,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-28T08:25:42Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "igorbarinov",
             "repo": "awesome-bitcoin",
-            "stars": 1357,
+            "stars": 1358,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:49.604Z"
@@ -838,7 +838,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T15:12:32Z",
-            "open_issues": 217,
+            "open_issues": 219,
             "owner": "ApeWorX",
             "repo": "ape",
             "stars": 1058,
@@ -1828,8 +1828,8 @@
             "id": 62893187,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-18T09:01:46Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-29T13:26:30Z",
+            "open_issues": 10,
             "owner": "bkrem",
             "repo": "awesome-solidity",
             "stars": 7080,
@@ -1874,7 +1874,7 @@
             "open_issues": 4,
             "owner": "AzizKpln",
             "repo": "Gokboru_Intel",
-            "stars": 2153,
+            "stars": 2156,
             "topics": [
               "advanced",
               "advanced-osint-tool",
@@ -2002,7 +2002,7 @@
             "open_issues": 0,
             "owner": "cypherpunk-symposium",
             "repo": "dark-forest-toolkit",
-            "stars": 1114,
+            "stars": 1113,
             "topics": [
               "arbitrage-bot",
               "autism",
@@ -2429,7 +2429,7 @@
             "open_issues": 57,
             "owner": "Mrtenz",
             "repo": "FindETH",
-            "stars": 213,
+            "stars": 214,
             "topics": [
               "derivation-path",
               "erc-20",
@@ -2712,7 +2712,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:45:40.169Z",
+    "last_updated": "2026-11-30T04:16:06.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "Here we discuss how one can investigate crypto hacks and security incidents, and collect all the possible tools and manuals! PRs are welcome! If any tool is missing - please open PR!",
@@ -2724,7 +2724,7 @@
       "open_issues": 25,
       "owner": "OffcierCia",
       "repo": "On-Chain-Investigations-Tools-List",
-      "stars": 1993,
+      "stars": 1994,
       "topics": [
         "aml",
         "awesome",
